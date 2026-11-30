@@ -1,0 +1,9 @@
+services:
+  chargenearby-ai:
+    build:
+      context: .
+      args:
+        VITE_OVERPASS_ENDPOINTS: ${VITE_OVERPASS_ENDPOINTS:-}
+    ports:
+      - "3000:80"
+    restart: unless-stopped
